@@ -1,0 +1,6 @@
+{
+  "name": "Optimum GTA World",
+  "description": "Playable 3D open-world mobile action game set across the futuristic Optimum metropolis with five technology districts, drivable vehicles, and story missions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
